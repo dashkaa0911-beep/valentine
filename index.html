@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Хүндэт Янжиндулмаа ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{ box-sizing:border-box; }
+
+body{
+  margin:0;
+  font-family:'Quicksand',sans-serif;
+  color:white;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+  background: radial-gradient(circle at 35% 25%, #ff6aa2, #5b1a6e, #0a0012);
+  animation: glowBG 9s ease-in-out infinite alternate;
+}
+
+@keyframes glowBG{
+  0%{
+    background: radial-gradient(circle at 35% 25%, #ff6aa2, #5b1a6e, #0a0012);
+  }
+  100%{
+    background: radial-gradient(circle at 35% 25%, #ff9acb, #7a2a8e, #140020);
+  }
+}
+
+.card{
+  width: min(1100px, 92vw);
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 22px;
+  padding: 28px 26px 22px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 28px rgba(255,105,180,0.28);
+}
+
+.title{
+  font-family:'Dancing Script',cursive;
+  font-size: 56px;
+  margin: 0 0 14px;
+  text-align:center;
+  text-shadow:0 0 18px rgba(255,105,180,0.60);
+}
+
+.grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: start;
+  margin-top: 10px;
+}
+
+.box{
+  background: rgba(0,0,0,0.14);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 18px;
+  padding: 16px 16px 14px;
+}
+
+.label{
+  font-size: 12px;
+  letter-spacing: 1.2px;
+  opacity: 0.65;
+  margin-bottom: 10px;
+}
+
+.poem{
+  font-family:'Dancing Script',cursive;
+  line-height: 1.9;
+  margin:0;
+}
+
+.en{ font-size: 26px; }
+.mn{ font-size: 21px; }
+
+.question{
+  margin-top: 16px;
+  font-family:'Dancing Script',cursive;
+  font-size: 34px;
+  text-align:center;
+  text-shadow:0 0 14px rgba(255,105,180,0.45);
+}
+
+.buttons{
+  margin-top: 12px;
+  display:flex;
+  gap: 14px;
+  justify-content:center;
+  align-items:center;
+}
+
+button{
+  padding: 14px 40px;
+  border:none;
+  border-radius: 999px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor:pointer;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+
+button:active{ transform: scale(0.98); }
+
+.yes{
+  background: linear-gradient(135deg, #ff6bb5, #ff1493, #e0115f);
+  color:white;
+  box-shadow: 0 0 20px rgba(255,20,147,0.35);
+  animation:pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse{
+  0%{ transform:scale(1); }
+  50%{ transform:scale(1.08); }
+  100%{ transform:scale(1); }
+}
+
+.no{
+  background: linear-gradient(135deg, #555, #3f3f3f);
+  color:white;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.35);
+}
+
+.no:hover{ filter: brightness(1.05); }
+.yes:hover{ box-shadow: 0 0 30px rgba(255,20,147,0.55); }
+
+/* Floating hearts */
+.heart{
+  position:fixed;
+  bottom:-40px;
+  font-size:22px;
+  opacity:0.75;
+  pointer-events:none;
+  animation: floatUp 6.5s linear forwards;
+}
+
+@keyframes floatUp{
+  to{ transform: translateY(-112vh); opacity:0; }
+}
+
+/* Heart explosion */
+.explode{
+  position:fixed;
+  font-size:30px;
+  pointer-events:none;
+  animation: boom 1.05s ease-out forwards;
+}
+
+@keyframes boom{
+  from{ transform:scale(0.5); opacity:1; }
+  to{ transform:scale(3); opacity:0; }
+}
+
+.result{
+  text-align:center;
+  padding: 34px 12px 26px;
+  font-family:'Dancing Script',cursive;
+  font-size: 56px;
+  text-shadow:0 0 18px rgba(255,105,180,0.6);
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 860px){
+  .title{ font-size: 42px; }
+  .grid{ grid-template-columns: 1fr; }
+  .en{ font-size: 22px; }
+  .mn{ font-size: 18px; }
+  .question{ font-size: 28px; }
+  .result{ font-size: 36px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card" id="main">
+  <h1 class="title">Хүндэт Янжиндулмаа ❤️</h1>
+
+  <div class="grid">
+    <div class="box">
+      <div class="label">EN</div>
+      <p class="poem en">
+        Can I be with you for four days?<br>
+        Spring. Summer. Autumn. Winter.<br><br>
+
+        Maybe three days<br>
+        Yesterday. Today. Tomorrow<br><br>
+
+        How about two days?<br>
+        Day and night<br><br>
+
+        One day is enough<br>
+        Everyday<br><br>
+
+        Will you be with me?
+      </p>
+    </div>
+
+    <div class="box">
+      <div class="label">MN</div>
+      <p class="poem mn">
+        Би чамтай хамт 4 хоног байж болох уу?<br>
+        Хавар, зун, намар, өвөл гээд<br><br>
+
+        Магадгүй 3хан хоног байж болох уу?<br>
+        Өчигдөр, өнөөдөр, маргааш гээд<br><br>
+
+        Эсвэл 2 хоног?<br>
+        Өдөр, шөнө гээд<br><br>
+
+        Гэхдээ ганцхан өдөр л хангалттай,<br>
+        тэр нь өдөр бүр<br><br>
+
+        Надтай чи хамт байх уу?
+      </p>
+    </div>
+  </div>
+
+  <div class="question">Надтай хамт байх уу? ❤️</div>
+
+  <div class="buttons">
+    <button class="yes" id="yesBtn">ТИЙМ</button>
+    <button class="no" id="noBtn">ҮГҮЙ</button>
+  </div>
+</div>
+
+<script>
+const main = document.getElementById("main");
+const yesBtn = document.getElementById("yesBtn");
+const noBtn  = document.getElementById("noBtn");
+
+/* Floating hearts */
+setInterval(() => {
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.textContent = "❤️";
+  h.style.left = (Math.random()*100) + "vw";
+  h.style.fontSize = (18 + Math.random()*18) + "px";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(), 6500);
+}, 800);
+
+/* Explosion */
+function explode(){
+  for(let i=0;i<28;i++){
+    const h = document.createElement("div");
+    h.className = "explode";
+    h.textContent = "💖";
+    h.style.left = (50 + (Math.random()-0.5)*44) + "%";
+    h.style.top  = (50 + (Math.random()-0.5)*44) + "%";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(), 1100);
+  }
+}
+
+yesBtn.addEventListener("click", () => {
+  explode();
+  main.innerHTML = '<div class="result">ТИЙМ ГЭВЭЛ ЯРИЛЦАХ ЗҮЙЛ ОЛОН БАЙНА ДАА 😌❤️</div>';
+});
+
+noBtn.addEventListener("click", () => {
+  main.innerHTML = '<div class="result">ЗА ЮУ ГЭЖ БИ ҮГҮЙ ГЭДЭГ ҮГ ХҮЛЭЭЖ АВАХ ВЭ ДЭЭ? ХӨӨРХӨНӨӨӨӨӨӨӨӨ 🥺💗</div>';
+});
+</script>
+
+</body>
+</html>
